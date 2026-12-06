@@ -19,6 +19,8 @@
 
 <p align="center">
   <a href="#why-cashman">Why</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#case-study">Case study</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#tech-stack">Stack</a> ·
   <a href="#getting-started">Get started</a> ·
@@ -33,15 +35,29 @@ Cash-man is a save-first personal finance app for people who abandon budgeting a
 
 It is built as a real, production-shaped Android project: multi-module Clean Architecture, MVVM with unidirectional state, an online account backed by a Room cache and a write outbox for offline use, and a CI/CD pipeline that builds, tests, and ships preview APKs from Git tags.
 
-> **Status:** early development. The skeleton (M0) is complete: design system, navigation shell, onboarding, session gate, Room schema v1, and CI/CD. Online foundation (network, mock API, auth, cache, outbox) is next.
+> **Status:** the MVP UI runs end to end against a mock API in alpha: onboarding and auth, cache-first Room reads, an offline write outbox, transactions, budgets, goals, and the safe-to-spend dashboard. Work is moving to the real backend contract and release hardening.
 
-## Design preview
+## Screenshots
+
+Every image below comes from the `alphaDebug` build running on an Android 16 emulator against the mock API, with synthetic sample data — no mockups or design-file renders.
 
 <p align="center">
-  <img src="docs/images/preview.svg" alt="Cash-man home dashboard and savings goals screens — design preview" width="100%">
+  <img src="docs/images/phone-dashboard.png" alt="Dashboard with the safe-to-spend card, monthly totals, budgets, and recent activity" width="32%">
+  <img src="docs/images/phone-activity.png" alt="Activity screen with transactions grouped by day" width="32%">
+  <img src="docs/images/phone-goal.png" alt="Savings goal detail with progress, projection, and contribution history" width="32%">
 </p>
 
-<p align="center"><sub>A design preview of the target experience. Screens are being implemented milestone by milestone.</sub></p>
+| Add an expense | Contribute to a goal |
+|---|---|
+| ![Adding a Dining expense and seeing it appear in Activity](docs/images/demo-add-transaction.gif) | ![Contributing to a savings goal and watching progress update](docs/images/demo-goal-contribution.gif) |
+
+Dark theme: [dashboard](docs/images/phone-dashboard-dark.png) · [activity](docs/images/phone-activity-dark.png) · [goal detail](docs/images/phone-goal-dark.png).
+
+## Case study
+
+The product and engineering story — the problem, constraints, key decisions,
+trade-offs, and results — is written up in
+[docs/CASE_STUDY.md](docs/CASE_STUDY.md).
 
 ## Why Cash-man
 
