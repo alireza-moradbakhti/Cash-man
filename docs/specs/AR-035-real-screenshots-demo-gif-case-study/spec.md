@@ -35,7 +35,7 @@ not only code and unit tests.
 - [x] Acceptance criteria met
 - [x] Tests added or updated for the new logic
 - [x] `./gradlew :app:assembleAlphaDebug test` passes locally
-- [ ] CI green on the pull request
+- [x] CI green on the pull request
 
 ## Technical design
 

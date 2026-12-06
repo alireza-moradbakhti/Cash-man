@@ -65,3 +65,4 @@
   pre-existing Bluetooth stack crash, no `com.cashman` fatal.
 - README image-disabled pass: screenshots section keeps full alt text and prose;
   both GIFs sit in a table with descriptive alt text.
+- PR #103: Alpha build & test pass, 7m20s (run 47598079273).
