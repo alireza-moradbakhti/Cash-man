@@ -66,8 +66,8 @@ subprojects {
     configurations.configureEach {
         resolutionStrategy.force(
             "androidx.room:room-compiler-processing:2.8.5",
-            "androidx.core:core:1.19.1",
-            "androidx.core:core-ktx:1.19.1",
+            "androidx.core:core:1.20.0",
+            "androidx.core:core-ktx:1.20.0",
             "androidx.profileinstaller:profileinstaller:1.4.1",
         )
     }
